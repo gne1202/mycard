@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>联系我们 · 影生万象</title>
+<meta name="description" content="影生万象·联系我们：皮影研学预约与体验须知，可在此留下信息，预约一场亲手挑签的影戏之约。">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="seal">影</span>
+      <span><b>影生万象</b><small>SHADOW · LIGHT THEATRE</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">影戏源流</a></li>
+      <li><a href="craft.html">刀过留光</a></li>
+      <li><a href="stage.html">关节成戏</a></li>
+      <li><a href="roles.html">行当切末</a></li>
+      <li><a href="schools.html">流派传承</a></li>
+      <li><a href="plays.html">幕里乾坤</a></li>
+      <li><a href="gallery.html">影画廊</a></li>
+      <li><a href="contact.html" class="active">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img src="images/workshop.jpg" alt="联系我们">
+  <div class="ph-in">
+    <span class="kicker">CONTACT</span>
+    <h1>联 系 我 们</h1>
+    <p>留一盏灯，等你来挑签</p>
+    <p class="crumb"><a href="index.html">首页</a><span class="sep">/</span>联系我们</p>
+  </div>
+</section>
+
+<!-- 联系方式 -->
+<section class="section">
+  <div class="wrap duo">
+    <div class="duo-media reveal"><img src="images/workshop.jpg" alt="研学工坊">
+      <span class="frame-tag">研学工坊</span></div>
+    <div class="duo-text reveal">
+      <p class="sub-en">GET IN TOUCH</p>
+      <h3>把影戏带到你身边</h3>
+      <p class="lead">无论是校园研学、社区展演，还是博物馆讲解，都欢迎与我们联络。</p>
+      <ul>
+        <li>邮箱：<a href="mailto:yingsheng@example.edu.cn">yingsheng@example.edu.cn</a></li>
+        <li>电话：<a href="tel:+8613800000000">138-0000-0000</a>（工作日 9:00–18:00）</li>
+        <li>地址：四川 · 成都 · 光影实验工坊</li>
+        <li>体验时长：约 90 分钟 / 场，建议 6 岁以上参加</li>
+      </ul>
+      <div class="audio-bar" style="margin-top:24px;border-radius:6px;">
+        <span class="note">♪</span>
+        <audio controls src="audio/dengying-liuguang.mp3"></audio>
+        <span>原创配乐《灯影流光》</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 场次表 -->
+<section class="section section--panel">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="kicker">SCHEDULE</span><h2>研 学 场 次</h2></div>
+    <div class="table-wrap reveal">
+      <table class="tb">
+        <caption>体验项目与开放场次（示意）</caption>
+        <thead><tr><th>项目</th><th>时长</th><th>适合人群</th><th>场次</th></tr></thead>
+        <tbody>
+          <tr><td>影戏入门导览</td><td>40 分钟</td><td>全年龄段</td><td>周二至周日 10:00</td></tr>
+          <tr><td>挑签操纵体验</td><td>60 分钟</td><td>8 岁以上</td><td>周二至周日 14:00</td></tr>
+          <tr><td>刻皮拓印工坊</td><td>90 分钟</td><td>10 岁以上</td><td>周末 15:30</td></tr>
+          <tr><td>校园专场演出</td><td>45 分钟</td><td>学校团体</td><td>预约制</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="form-note" style="margin-top:14px;">场次为课程作品示意安排，实际以预约沟通为准。</p>
+  </div>
+</section>
+
+<!-- 预约表单 -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="kicker">BOOKING</span><h2>预 约 一 场 影 戏</h2>
+      <p>填写下方信息即可预约研学体验（本地演示，不会上传服务器）</p></div>
+    <form class="form-card" data-validate novalidate>
+      <div class="f-grid">
+        <div class="f-item">
+          <label for="fName">姓名 <i>*</i></label>
+          <input id="fName" name="name" type="text" required data-label="姓名" placeholder="请输入您的姓名">
+          <span class="err"></span>
+        </div>
+        <div class="f-item">
+          <label for="fPhone">手机 <i>*</i></label>
+          <input id="fPhone" name="phone" type="tel" required data-label="手机号" placeholder="11 位手机号">
+          <span class="err"></span>
+        </div>
+        <div class="f-item">
+          <label for="fMail">邮箱</label>
+          <input id="fMail" name="email" type="email" data-label="邮箱" placeholder="选填，用于接收回执">
+          <span class="err"></span>
+        </div>
+        <div class="f-item">
+          <label for="fNum">预约人数</label>
+          <input id="fNum" name="people" type="number" min="1" max="60" value="2" data-label="预约人数">
+          <span class="err"></span>
+        </div>
+        <div class="f-item">
+          <label for="fDate">期望日期</label>
+          <input id="fDate" name="date" type="date" data-label="期望日期">
+          <span class="err"></span>
+        </div>
+        <div class="f-item">
+          <label for="fProj">体验项目</label>
+          <select id="fProj" name="project">
+            <option>影戏入门导览</option>
+            <option>挑签操纵体验</option>
+            <option>刻皮拓印工坊</option>
+            <option>校园专场演出</option>
+          </select>
+          <span class="err"></span>
+        </div>
+        <div class="f-item full">
+          <label for="fNote">留言 <i>*</i></label>
+          <textarea id="fNote" name="note" rows="4" required data-label="留言" data-min="5"
+            placeholder="说说你的期待，例如想体验哪个环节、有多少人同行……（不少于 5 个字）"></textarea>
+          <span class="err"></span>
+        </div>
+        <div class="f-item full">
+          <div class="checks">
+            <label><input type="checkbox" id="agree" name="agree"> 我已阅读并同意体验须知</label>
+          </div>
+        </div>
+      </div>
+      <button class="btn" type="submit">提 交 预 约</button>
+      <div class="form-ok"></div>
+      <p class="form-note">提示：本表单仅作前端校验演示，数据不会离开你的浏览器。</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fbrand"><span class="seal">影</span><b>影生万象</b>
+        <p style="margin-top:14px;">皮影戏 · 光影实验剧场<br>以网页为白幕、以代码为竹签，让千年光影在指尖重新开演。</p></div>
+      <div><h5>四幕导览</h5><ul>
+        <li><a href="about.html">一灯开幕 · 影戏源流</a></li>
+        <li><a href="craft.html">刀过留光 · 制皮工艺</a></li>
+        <li><a href="stage.html">关节成戏 · 操纵台</a></li>
+        <li><a href="plays.html">幕里乾坤 · 经典剧目</a></li></ul></div>
+      <div><h5>站点地图</h5><ul>
+        <li><a href="roles.html">行当切末</a></li>
+        <li><a href="schools.html">流派传承</a></li>
+        <li><a href="gallery.html">影画廊</a></li>
+        <li><a href="contact.html">联系我们 · 研学预约</a></li>
+        <li><a href="ai.txt">AI 制作说明</a></li></ul></div>
+      <div><h5>制作团队 · 联系</h5>
+        <p>光影实验小组　统筹/视觉/前端：文心</p>
+        <p>邮箱：<a href="mailto:yingsheng@example.edu.cn">yingsheng@example.edu.cn</a></p>
+        <p>电话：<a href="tel:+8613800000000">138-0000-0000</a></p></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> 影生万象 · 皮影戏光影实验剧场　保留所有权利</span>
+      <span>课程作品，全部画面与音乐均为原创程序生成，仅供教学交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<audio id="bgm" src="audio/dengying-liuguang.mp3" loop preload="none"></audio>
+<script src="js/site.js"></script>
+</body>
+</html>
